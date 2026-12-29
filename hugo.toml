@@ -1,0 +1,50 @@
+# The deploy workflow overrides baseURL with the address GitHub Pages reports.
+baseURL = 'https://aokblast.github.io/'
+locale = 'en-us'
+title = 'aokblast'
+theme = 'typo'
+
+[taxonomies]
+tag = 'tags'
+
+[params]
+description = "aokblast's blog"
+
+theme = 'auto'
+colorPalette = 'default'
+hideHeader = false
+
+homeIntroTitle = 'Hi!'
+homeIntroContent = "Welcome to my blog."
+
+homeCollectionTitle = 'Posts'
+homeCollection = 'posts'
+
+paginationSize = 20
+listSummaries = true
+listDateFormat = '2 Jan 2006'
+
+[params.breadcrumbs]
+enabled = true
+showCurrentPage = true
+home = "Home"
+
+[[params.social]]
+name = "github"
+url = "https://github.com/aokblast"
+
+# No leading slash: these are resolved against baseURL (see layouts/partials/header.html).
+[[params.menu]]
+name = "home"
+url = ""
+
+[[params.menu]]
+name = "posts"
+url = "posts/"
+
+[[params.menu]]
+name = "tags"
+url = "tags/"
+
+[markup.highlight]
+noClasses = false
